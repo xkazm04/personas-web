@@ -22,7 +22,10 @@ async function openReviewsInDemo(page: Page) {
   // Reviews sits in Overview's level-2 panel, which opens with the section.
   await page.locator("a[href='/dashboard/home']").first().click();
   await page.waitForURL("**/dashboard/home");
-  await page.locator("a[href='/dashboard/reviews']").first().click();
+  // The phone tab bar renders a hidden Reviews link ahead of the panel's. A bare
+  // .first() can bind to the hidden one before the panel mounts and never see
+  // the visible link, so only visible links are candidates.
+  await page.locator("a[href='/dashboard/reviews']:visible").first().click();
   await page.waitForURL("**/dashboard/reviews");
 }
 
