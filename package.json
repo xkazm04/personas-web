@@ -51,7 +51,7 @@
   },
   "dependencies": {
     "@sentry/nextjs": "^11.12.0",
-    "@supabase/supabase-js": "^2.112.2",
+    "@supabase/supabase-js": "^2.119.2",
     "framer-motion": "^14.9.0",
     "geist": "^1.9.2",
     "lucide-react": "^1.61.0",
@@ -61,7 +61,7 @@
     "recharts": "^3.10.1",
     "shiki": "^4.5.0",
     "swr": "^2.5.1",
-    "zustand": "^5.0.16"
+    "zustand": "^5.1.0"
   },
   "devDependencies": {
     "@babel/core": "^7.29.7",
@@ -72,7 +72,7 @@
     "@types/react-dom": "^19.3.0",
     "@vitest/coverage-v8": "^5.0.5",
     "cross-env": "^10.1.0",
-    "eslint": "^10.13.0",
+    "eslint": "^10.15.0",
     "eslint-config-next": "^16.4.6",
     "pg": "^8.23.1",
     "tailwindcss": "^4.3.5",
